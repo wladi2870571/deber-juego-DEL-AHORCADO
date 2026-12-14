@@ -1,10 +1,40 @@
-# Juego del Ahorcado
+# Juego del Ahorcado educativo
 
-Proyecto de programación de primer semestre. Es el juego del ahorcado hecho en **Python** y se juega en la consola.
+**Proyecto integrador:** El impacto de las nuevas tecnologías en la sociedad: desarrollo y proyección de soluciones informáticas
+
+| Dato | Detalle |
+|---|---|
+| Integrantes | Wladimir Oña |
+| Asignatura | [Nombre de la asignatura] |
+| Docente | [Nombre del docente] |
+| Semestre | Primer semestre |
+| Fecha | Diciembre de 2026 (semana 8) |
+
+## Objetivo del sistema
+
+Ofrecer un juego sencillo para **practicar vocabulario y ortografía de forma entretenida**, con respuesta inmediata y sin depender de otra persona. Es un ejemplo de cómo la tecnología cambia la forma de aprender: el repaso se convierte en un juego.
+
+## Descripción de funcionalidades
+
+| N.º | Funcionalidad | Dónde está en el código |
+|---|---|---|
+| 1 | Menú con Jugar, Instrucciones y Salir | `ahorcado.py`, `presentacion.mostrar_menu()` |
+| 2 | Elegir una palabra al azar desde `palabras.txt` | `datos.cargar_palabras()`, `logica.elegir_palabra()` |
+| 3 | Mostrar la palabra con guiones: `_ _ _ _` | `logica.palabra_oculta()` |
+| 4 | Validar la letra (vacía, varias letras, números o repetida) | `logica.revisar_letra()` |
+| 5 | Mostrar la letra si está o restar un intento si no está | `presentacion.jugar()` |
+| 6 | Dibujar el ahorcado según los errores (6 intentos) | `datos.dibujos`, `presentacion.mostrar_tablero()` |
+| 7 | Avisar si ganó o perdió y preguntar si quiere jugar otra vez | `logica.gano()`, `logica.perdio()`, `ahorcado.py` |
+
+La lista de palabras incluye animales, frutas, países, programación y **tecnología** (Internet, robot, nube, algoritmo…). Se pueden agregar más palabras en `palabras.txt` sin tocar el código.
+
+## Video demostrativo
+
+[Ver el video del juego funcionando](video/demo_ahorcado.mp4) (55 segundos): menú, instrucciones, validación de letras, una partida ganada y una perdida.
 
 ## ¿Cómo se juega?
 
-1. El programa elige una palabra secreta al azar y la muestra con guiones: `_ _ _ _`
+1. El programa elige una palabra secreta al azar y la muestra con guiones.
 2. En cada turno escribes una letra.
 3. Si la letra está en la palabra, aparece en su lugar.
 4. Si no está, pierdes un intento y se dibuja una parte del muñeco.
@@ -39,7 +69,8 @@ deber-juego-DEL-AHORCADO/
 ├── logica.py          -> capa de lógica (reglas del juego)
 ├── datos.py           -> capa de datos (dibujos y lectura de palabras)
 ├── palabras.txt       -> lista de palabras secretas
-└── diagramas/         -> diagramas de flujo, casos de uso y arquitectura
+├── diagramas/         -> diagramas de flujo, casos de uso y arquitectura
+└── video/             -> video demostrativo del juego
 ```
 
 ## Diagramas
@@ -70,7 +101,21 @@ Antes de programar hice estos diagramas. El código sigue lo que está en ellos.
 | Conector A (volver a pedir letra) | el bucle `while` de `presentacion.jugar()` |
 | ¿Jugar otra vez? / Conector B | el bucle `while otra_vez == "S"` en `ahorcado.py` |
 
+## Relación con las 4 unidades
+
+| Unidad | Semanas | Qué se aplicó |
+|---|---|---|
+| Unidad 1 | 1 y 2 | Selección del programa, diagramas funcionales y arquitectura |
+| Unidad 2 | 3 y 4 | GitHub, diagramas de flujo, entorno de desarrollo, avance inicial |
+| Unidad 3 | 5 y 6 | Condicionales, bucles y comentarios: juego completo |
+| Unidad 4 | 7 y 8 | Funciones con una sola tarea, revisión de código y entrega final |
+
+## Impacto de la tecnología y proyección
+
+La tecnología permite aprender jugando, practicar a cualquier hora y compartir el código con otros. También trae retos, como la brecha digital y el exceso de tiempo frente a la pantalla. Mejoras futuras: interfaz gráfica o versión web, niveles y puntaje, categorías elegidas por el jugador, modo para dos jugadores y opciones de accesibilidad.
+
 ## Avance del proyecto
 
 - **Paso 1:** repositorio, diagramas, entorno de desarrollo y primer avance (menú, instrucciones, elegir palabra y mostrarla con guiones).
 - **Paso 2:** juego completo: pedir letras, validar, restar intentos, dibujar el ahorcado, ganar o perder y jugar otra vez.
+- **Entrega final (semana 8):** README completo, palabras de tecnología, video demostrativo y documentación del proyecto.
