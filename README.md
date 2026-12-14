@@ -5,7 +5,7 @@
 | Dato | Detalle |
 |---|---|
 | Integrantes | Wladimir Oña |
-| Asignatura | [Nombre de la asignatura] |
+| Asignatura | Fundamentos de Programación (UIDE) |
 | Docente | [Nombre del docente] |
 | Semestre | Primer semestre |
 | Fecha | Diciembre de 2026 (semana 8) |
