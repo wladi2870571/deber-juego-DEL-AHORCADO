@@ -1,8 +1,3 @@
-# ==============================================
-#          JUEGO DEL AHORCADO EN PYTHON
-# ==============================================
-# Para jugar, escribe en la terminal:
-#     python ahorcado.py
 
 import random   # sirve para elegir una palabra al azar
 
