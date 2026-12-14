@@ -1,0 +1,6 @@
+# archivos que crea Python y no hace falta subir
+__pycache__/
+*.pyc
+
+# configuracion del editor
+.vscode/
