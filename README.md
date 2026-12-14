@@ -73,4 +73,4 @@ Antes de programar hice estos diagramas. El código sigue lo que está en ellos.
 ## Avance del proyecto
 
 - **Paso 1:** repositorio, diagramas, entorno de desarrollo y primer avance (menú, instrucciones, elegir palabra y mostrarla con guiones).
-- **Paso 2 (pendiente):** pedir letras, validar, restar intentos, dibujar el ahorcado, ganar o perder y jugar otra vez.
+- **Paso 2:** juego completo: pedir letras, validar, restar intentos, dibujar el ahorcado, ganar o perder y jugar otra vez.

@@ -42,11 +42,32 @@ def mostrar_tablero(palabra, usadas, intentos):
     print("Letras usadas:", usadas)
 
 
-# AVANCE: por ahora solo elige la palabra y la muestra con guiones
-# FALTA (Paso 2): pedir letras, restar intentos, ganar o perder
+# una partida completa (sigue el diagrama de flujo)
 def jugar():
     palabra = logica.elegir_palabra()
     intentos = datos.INTENTOS_MAXIMOS
     usadas = []
+
+    # se repite hasta que gane o pierda
+    while logica.gano(palabra, usadas) == False and logica.perdio(intentos) == False:
+        mostrar_tablero(palabra, usadas, intentos)
+        letra = input("Escribe una letra: ").upper()
+
+        error = logica.revisar_letra(letra, usadas)
+        if error != "":
+            # la letra no es valida, se vuelve a pedir
+            print(">>", error)
+        else:
+            usadas.append(letra)
+            if letra in palabra:
+                print(">> Muy bien, la letra esta en la palabra.")
+            else:
+                intentos = intentos - 1
+                print(">> La letra no esta. Pierdes un intento.")
+
+    # cuando sale del while es porque gano o perdio
     mostrar_tablero(palabra, usadas, intentos)
-    print("(en construccion...)")
+    if logica.gano(palabra, usadas):
+        print("¡GANASTE! La palabra era", palabra)
+    else:
+        print("PERDISTE. La palabra era", palabra)

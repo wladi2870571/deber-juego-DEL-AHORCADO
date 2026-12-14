@@ -19,7 +19,11 @@ while salir == False:
     opcion = presentacion.mostrar_menu()
 
     if opcion == "1":
-        presentacion.jugar()
+        otra_vez = "S"
+        # se juega mientras el jugador quiera
+        while otra_vez == "S":
+            presentacion.jugar()
+            otra_vez = input("¿Quieres jugar otra vez? (S/N): ").upper()
     elif opcion == "2":
         presentacion.mostrar_instrucciones()
     elif opcion == "3":

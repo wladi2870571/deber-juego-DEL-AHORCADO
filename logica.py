@@ -26,4 +26,33 @@ def palabra_oculta(palabra, usadas):
     return resultado
 
 
-# FALTA (Paso 2): revisar la letra, ver si gano o perdio
+# revisa si lo que escribio el jugador es una letra valida
+# devuelve un mensaje de error, o "" si esta bien
+def revisar_letra(letra, usadas):
+    if len(letra) == 0:
+        return "No escribiste nada."
+    elif len(letra) > 1:
+        return "Escribe solo UNA letra."
+    elif letra not in datos.ALFABETO:
+        return "Eso no es una letra (no uses numeros ni tildes)."
+    elif letra in usadas:
+        return "Ya usaste esa letra, prueba otra."
+    else:
+        return ""
+
+
+# revisa si el jugador ya adivino toda la palabra
+def gano(palabra, usadas):
+    for letra in palabra:
+        # si falta una letra todavia no gana
+        if letra not in usadas:
+            return False
+    return True
+
+
+# revisa si se acabaron los intentos
+def perdio(intentos):
+    if intentos == 0:
+        return True
+    else:
+        return False
