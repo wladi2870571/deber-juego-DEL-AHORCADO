@@ -28,10 +28,6 @@ Ofrecer un juego sencillo para **practicar vocabulario y ortografía de forma en
 
 La lista de palabras incluye animales, frutas, países, programación y **tecnología** (Internet, robot, nube, algoritmo…). Se pueden agregar más palabras en `palabras.txt` sin tocar el código.
 
-## Video demostrativo
-
-[Ver el video del juego funcionando](video/demo_ahorcado.mp4) (55 segundos): menú, instrucciones, validación de letras, una partida ganada y una perdida.
-
 ## ¿Cómo se juega?
 
 1. El programa elige una palabra secreta al azar y la muestra con guiones.
@@ -69,8 +65,7 @@ deber-juego-DEL-AHORCADO/
 ├── logica.py          -> capa de lógica (reglas del juego)
 ├── datos.py           -> capa de datos (dibujos y lectura de palabras)
 ├── palabras.txt       -> lista de palabras secretas
-├── diagramas/         -> diagramas de flujo, casos de uso y arquitectura
-└── video/             -> video demostrativo del juego
+└── diagramas/         -> diagramas de flujo, casos de uso y arquitectura
 ```
 
 ## Diagramas
@@ -118,4 +113,4 @@ La tecnología permite aprender jugando, practicar a cualquier hora y compartir 
 
 - **Paso 1:** repositorio, diagramas, entorno de desarrollo y primer avance (menú, instrucciones, elegir palabra y mostrarla con guiones).
 - **Paso 2:** juego completo: pedir letras, validar, restar intentos, dibujar el ahorcado, ganar o perder y jugar otra vez.
-- **Entrega final (semana 8):** README completo, palabras de tecnología, video demostrativo y documentación del proyecto.
+- **Entrega final (semana 8):** README completo, palabras de tecnología y documentación del proyecto.
